@@ -1,0 +1,27 @@
+<html>
+<head></head>
+<body>
+<h1>ordered list types</h1>
+<ol>
+<li><b>orderedlist(OL)</b></li>
+</ol>
+<ol>
+<li>html</li>
+<li>css</li>
+<li>js</li>
+</ol>
+   
+
+<ol typee="A">
+<li>apple</li>
+<li>banana</li>
+<li>mango</li>
+</ol>
+
+<ol type="a">
+<li>tamato</li>
+<li>carrot</li>
+<li>mango</li>
+</ol>
+</body>
+</html>
